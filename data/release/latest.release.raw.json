@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 661,
       "digest": "sha256:d254c40124fe0ad2770b986710bae453a12e0cfecc276f3e37f2ad6f51845048",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-11-02T14:50:04Z",
       "updated_at": "2026-11-02T14:50:04Z",
       "browser_download_url": "https://github.com/plutov/oq/releases/download/v0.0.23/oq_0.0.23_checksums.txt"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4611030,
       "digest": "sha256:10cd6fec447a52244cf7c2d90a0dc970d689249769d6bffb4355e14cd504597a",
-      "download_count": 43,
+      "download_count": 47,
       "created_at": "2026-11-02T14:50:03Z",
       "updated_at": "2026-11-02T14:50:03Z",
       "browser_download_url": "https://github.com/plutov/oq/releases/download/v0.0.23/oq_0.0.23_linux_amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 4170312,
       "digest": "sha256:367b28172860d675f4a992917219088c8cc4e0c668e4424ea673f2db7d4b4fc1",
-      "download_count": 6,
+      "download_count": 11,
       "created_at": "2026-11-02T14:50:01Z",
       "updated_at": "2026-11-02T14:50:01Z",
       "browser_download_url": "https://github.com/plutov/oq/releases/download/v0.0.23/oq_0.0.23_linux_arm64.tar.gz"
